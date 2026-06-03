@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Devadharshini 👋
+
+Computer Science student passionate about AI, Data Science, and Software Development.
+
+🔹 Building and deploying real-world projects  
+🔹 Exploring Machine Learning & Generative AI  
+🔹 Learning through hands-on development  
+
+Tech Stack: Python • SQL • Scikit-learn • Streamlit • Git • GitHub
+
+📫 Connect with me on LinkedIn : https://www.linkedin.com/in/devadharshini-k-82b7ba314?utm_source=share_via&utm_content=profile&utm_medium=member_android
