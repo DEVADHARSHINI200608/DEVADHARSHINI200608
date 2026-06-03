@@ -22,7 +22,7 @@ Computer Science student passionate about AI, Data Science, and Software Develop
 🔹 Exploring Machine Learning & Generative AI  
 🔹 Learning through hands-on development  
 
-Tech Stack: Python • SQL • Scikit-learn • Streamlit • Git • GitHub
+Python | C | C++ | HTML5 | CSS3 | Flask | NumPy | Pandas | Matplotlib | Scikit-learn | PyTorch | TensorFlow | MySQL | SQLite | Git | GitHub | Render
 
 
 ## 🌐 Socials:
